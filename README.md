@@ -1,4 +1,6 @@
-# Cricket Live Insights
+# GameSense
+
+GameSense is an AI-powered sports analytics platform that bridges the gap between watching live matches and following scorecards through interactive field visualizations, pressure analysis, environmental insights, and tactical decision explanations, making match-following more immersive and insightful.
 
 Live cricket scorecard and insights app. **Current stage: prototype.** One real T20 match (IPL 2026 Final, from Cricsheet) is replayed ball by ball, from memory, into a mobile-first web UI. No Docker or database needed. See [ADR 0004](./docs/adr/0004-prototype-in-memory-single-match.md).
 
