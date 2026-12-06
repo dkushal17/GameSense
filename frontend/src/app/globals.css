@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/barlow-semi-condensed-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/barlow-semi-condensed-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");
+}
+
+/* Class-based dark mode: <html class="dark">. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---- Design tokens ------------------------------------------------------- */
+:root {
+  --bg: #f5faf8;
+  --surface: #ffffff;
+  --surface-2: #f0f5f2;
+  --surface-3: #e4e9e7;
+  --line: #bcc9c6;
+  --text: #171d1c;
+  --muted: #3d4947;
+  --faint: #5c6b68;
+
+  --brand: #00685f;
+  --brand-2: #3f6560;
+  --brand-soft: #e0f0eb;
+  --on-brand: #ffffff;
+  --gt-series: #1b2133;
+
+  --four: #008378;
+  --six: #b45309;
+  --wicket: #d41920;
+  --extra: #a84e08;
+  --dot: #697573;
+  /* Field View shot outcomes (validated: dataviz validate_palette.js, light on #ffffff) */
+  --shot-runs: #3f6560;
+  --shot-four: #008378;
+  --shot-six: #b45309;
+  --shot-wicket: #d41920;
+  --shot-dot: #697573;
+  --field-turf: #e6f2ec;
+  --pitch: #c7b299;
+  /* Two-way splits (Venue tab): validated pair, light. */
+  --split-a: #00685f;
+  --split-b: #b45309;
+  /* Pressure bands, by position in the API's band list (Low -> Extreme). */
+  --band-0: #008378;
+  --band-1: #a84e08;
+  --band-2: #c54408;
+  --band-3: #d41920;
+
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -12px rgb(15 23 42 / 0.12);
+}
+
+.dark {
+  --bg: #0f1413;
+  --surface: #171d1c;
+  --surface-2: #1b2120;
+  --surface-3: #303635;
+  --line: #3d4947;
+  --text: #dee4e1;
+  --muted: #bcc9c6;
+  --faint: #a6b4b1;
+
+  --brand: #6bd8cb;
+  --brand-2: #a6cfc8;
+  --brand-soft: #223b37;
+  --on-brand: #003732;
+  --gt-series: #dbbe6e;
+
+  --four: #6bd8cb;
+  --six: #ffbc75;
+  --wicket: #ffaaaa;
+  --extra: #ffbc75;
+  --dot: #879391;
+  /* Field View: one step darker than the light ramps so dark mode passes (on #0e1527) */
+  --shot-runs: #a6cfc8;
+  --shot-four: #6bd8cb;
+  --shot-six: #ffbc75;
+  --shot-wicket: #ffaaaa;
+  --shot-dot: #879391;
+  --field-turf: #13211c;
+  --pitch: #5c5144;
+  --split-a: #6bd8cb;
+  --split-b: #ffbc75;
+  --band-0: #6bd8cb;
+  --band-1: #ffbc75;
+  --band-2: #fb923c;
+  --band-3: #ffaaaa;
+
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px -16px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --color-brand-soft: var(--brand-soft);
+  --color-on-brand: var(--on-brand);
+  --color-four: var(--four);
+  --color-six: var(--six);
+  --color-wicket: var(--wicket);
+  --color-extra: var(--extra);
+  --color-dot: var(--dot);
+  --color-split-a: var(--split-a);
+  --color-split-b: var(--split-b);
+  --shadow-card: var(--shadow);
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  --font-display: "Barlow Semi Condensed", "Arial Narrow", var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --animate-pop-in: pop-in 420ms cubic-bezier(0.2, 0.9, 0.3, 1.2);
+  --animate-slide-in: slide-in 380ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-pulse-ring: pulse-ring 1.8s ease-out infinite;
+  --animate-shot-in: shot-in 320ms cubic-bezier(0.2, 0, 0, 1);
+  --animate-fade-in: fade-in 200ms ease-out;
+  --animate-sheet-up: sheet-up 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-panel-in: panel-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  @keyframes pop-in {
+    0% { transform: scale(0.6); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes slide-in {
+    0% { transform: translateY(-8px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes shot-in {
+    0% { transform: scale(0); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes fade-in {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  @keyframes sheet-up {
+    0% { transform: translateY(100%); }
+    100% { transform: translateY(0); }
+  }
+  @keyframes panel-in {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(0); }
+  }
+  @keyframes drain {
+    0% { transform: scaleX(1); }
+    100% { transform: scaleX(0); }
+  }
+  @keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--wicket) 55%, transparent); }
+    100% { box-shadow: 0 0 0 8px transparent; }
+  }
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scores and figures line up in columns. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+/* Decision Explainer (A1): the shot line draws from the striker to where the ball went. */
+@keyframes draw-shot {
+  from { stroke-dashoffset: var(--shot-length); }
+  to { stroke-dashoffset: 0; }
+}

@@ -1,0 +1,20 @@
+# Alerts (B9) — see docs/prd-trd.md §2.9 and ADR 0008.
+version: alerts_v1
+
+milestones:
+  fifty: 50          # batter's runs crossing this fire a "fifty" alert
+  hundred: 100
+five_for: 5          # bowler's wickets in the innings reaching this
+pressure_bands: [High, Extreme]   # Pressure Index entering one of these from a lower band
+
+# str.format templates. Ball alerts: {batter} {bowler} {score} {runs} {balls};
+# wicket adds {how} (scorecard notation, e.g. c Gill b Rashid); fifty/hundred add {milestone}; five_for adds {wickets} {figures}.
+# Pressure: {band} {pi} {reason}.
+messages:
+  wicket:   { title: "Wicket!", text: "{batter} {how} {runs} ({balls}). Score {score}" }
+  four:     { title: "Four", text: "{batter} hits {bowler} for four. Score {score}" }
+  six:      { title: "Six!", text: "{batter} hits {bowler} for six. Score {score}" }
+  fifty:    { title: "Fifty for {batter}", text: "{batter} reaches {milestone} off {balls} balls" }
+  hundred:  { title: "Hundred for {batter}", text: "{batter} reaches {milestone} off {balls} balls" }
+  five_for: { title: "Five-for: {bowler}", text: "{bowler} has {figures}" }
+  pressure: { title: "Pressure {band}", text: "{reason}" }

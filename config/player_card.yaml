@@ -1,0 +1,6 @@
+# Player Card (B10) — see docs/prd-trd.md §2.9 and ADR 0010.
+version: player_card_v1
+
+milestones:
+  fifty: 50      # an innings of at least this many runs (and under a hundred) counts as a fifty
+  hundred: 100

@@ -1,0 +1,8 @@
+# Post-innings report (A4, ADR 0011). Phases come from config/phases.yaml.
+version: report_v1
+
+turning_points: 5   # balls with the largest win-chance swing
+top_batters: 3
+top_bowlers: 3
+top_zones: 3        # Field View zones with the most runs
+high_pressure_bands: [High, Extreme]   # time spent in these bands is reported

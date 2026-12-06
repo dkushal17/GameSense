@@ -1,0 +1,1 @@
+"""Immutable cricket value objects."""

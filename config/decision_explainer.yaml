@@ -1,0 +1,121 @@
+# A1 Retrospective Tactical Decision Explainer configuration (thresholds & deterministic cues).
+version: decision_explainer_v1
+
+# Enforce minimum historical sample size for statistical factors (Micro-task 4).
+min_historical_sample: 30
+
+# Boundary zones strictly shorter than straight_m (75 m in zones.yaml) qualify as
+# shorter-boundary targets (note: zones.yaml boundaries are illustrative).
+shorter_boundary_zones:
+  square_off: ["Extra cover", "Cover", "Point", "Backward point"]
+  square_leg: ["Fine leg", "Long leg", "Backward square leg", "Square leg", "Mid-wicket", "Cow corner"]
+  behind: ["Behind the keeper", "Third man", "Slips"]
+
+shot_patterns:
+  - { name: drive, keywords: ["drive", "drives", "driven", "drove"], aggressive: true }
+  - { name: pull, keywords: ["pull", "pulls", "pulled"], aggressive: true }
+  - { name: hook, keywords: ["hook", "hooks", "hooked"], aggressive: true }
+  - { name: cut, keywords: ["cut", "cuts", "cutting", "carves"], aggressive: true }
+  - { name: upper-cut, keywords: ["upper-cut", "upper cut", "ramped", "ramp", "scoop"], aggressive: true }
+  - { name: sweep, keywords: ["sweep", "sweeps", "swept", "reverse sweep"], aggressive: true }
+  - { name: flick, keywords: ["flick", "flicks", "flicked", "whipped", "whips", "clipped", "clips"], aggressive: true }
+  - { name: slog, keywords: ["slog", "slogs", "smacks", "smashed", "smashes", "clobbers", "tonked", "flat-bat", "loft", "lofted"], aggressive: true }
+  - { name: punch, keywords: ["punch", "punched", "punches"], aggressive: false }
+  - { name: tuck_work, keywords: ["worked", "works", "tucked", "tucks", "nudged", "nudges", "steered", "steers", "dabbed", "shovels"], aggressive: false }
+  - { name: defend, keywords: ["defend", "defended", "defends", "blocks", "blocked"], aggressive: false }
+  - { name: leave, keywords: ["left alone", "let go", "lets go", "left it"], aggressive: false }
+
+line_patterns:
+  - { name: outside_off, keywords: ["outside off", "fourth stump", "fifth stump", "wide outside off"] }
+  - { name: off_stump, keywords: ["off stump", "on off", "around off"] }
+  - { name: middle_stump, keywords: ["middle stump", "on middle", "middle and leg", "middle and off"] }
+  - { name: leg_stump, keywords: ["leg stump", "on leg", "on his pads", "on the pads", "on pad", "onto gill's pads"] }
+  - { name: down_leg, keywords: ["down leg", "down the leg"] }
+
+length_patterns:
+  - { name: yorker, keywords: ["yorker", "yorkers", "yorks", "yorked"] }
+  - { name: full_toss, keywords: ["full toss"] }
+  - { name: full, keywords: ["full", "fuller", "pitched up", "half-volley", "overpitched"] }
+  - { name: good_length, keywords: ["good length", "hard length", "length ball", "on a length"] }
+  - { name: back_of_length, keywords: ["back of a length", "back of length", "shortish", "back-of-length"] }
+  - { name: short_bouncer, keywords: ["bouncer", "banged in short", "banged short", "short ball", "halfway down", "ducks under", "neck-high", "head-height"] }
+
+variation_patterns:
+  - { name: slower, keywords: ["slower", "pace off", "change of pace", "back-of-the-hand", "back of hand", "knuckle"] }
+  - { name: seam_variation, keywords: ["cross-seamer", "cross seam", "scrambled-seam", "wobble-seam", "cutter"] }
+
+angle_patterns:
+  - { name: around_wicket, keywords: ["around the wicket", "round the wicket"] }
+  - { name: over_wicket, keywords: ["over the wicket"] }
+
+field_mention_patterns:
+  - "first slip"
+  - "slip"
+  - "short third"
+  - "short fine leg"
+  - "vacant"
+  - "in the gap"
+  - "big gap"
+  - "stationed"
+
+decline_run_patterns:
+  - "sent back"
+  - "refused"
+  - "turned down"
+
+# Deterministic contextual factor scoring thresholds (A1 Micro-task 4).
+# Historical statistical factors enforce `min_historical_sample` (n >= 30);
+# directly observed facts (boundaries, score, RRR, remaining quota, conditions) do not.
+scoring:
+  max_overs_per_bowler_t20: 4
+  batter_high_sr: 135.0
+  batter_low_sr: 110.0
+  batter_high_boundary_pct: 18.0
+  batter_high_dot_pct: 42.0
+  batter_vulnerable_bpd: 18.0
+  batter_min_dismissals_vuln: 2
+  bowler_strong_econ_pp_mid: 7.5
+  bowler_expensive_econ_pp_mid: 9.2
+  bowler_strong_econ_death: 9.2
+  bowler_expensive_econ_death: 11.2
+  bowler_strong_sr: 18.0
+  pressure_high_pi: 60
+  pressure_low_pi: 35
+  dot_streak_pressure: 3
+  drought_balls_pressure: 10
+  wickets_collapsed: 3
+  wickets_in_hand_max_fallen: 2
+  rrr_steep_gap: 1.5
+  rrr_comfortable_gap: -1.0
+  powerplay_max_outer_fielders: 2
+  shorter_boundary_max_m: 72.0
+
+# Retrospective explanation guardrails (A1 Micro-task 5).
+explanation_guardrails:
+  outcome_quality_note: >-
+    A successful outcome does not automatically mean a sound pre-decision choice,
+    and an unsuccessful outcome does not automatically mean a poor decision.
+  banned_intent_phrases:
+    - "intended to"
+    - "wanted to"
+    - "hoped to"
+    - "hoping to"
+    - "meant to"
+    - "tried to target"
+    - "decided in his head"
+    - "knew the batter would"
+    - "knew the bowler would"
+    - "in his mind"
+  banned_future_phrases:
+    - "will win"
+    - "will lose"
+    - "will score"
+    - "next ball"
+    - "next over"
+    - "should bowl"
+    - "should hit"
+    - "ought to"
+    - "we recommend"
+    - "is likely to happen"
+    - "predict "
+    - "prediction"

@@ -1,0 +1,34 @@
+# Player profiles for the replayed match (Cricsheet 1535465, IPL 2026 Final). ADR 0010.
+# Source: ESPNcricinfo match roster and player pages, read 2026-12-05. That data belongs to
+# ESPNcricinfo: for this local prototype only, do not publish or redistribute.
+# Keys are the Cricsheet names. role: ESPNcricinfo's playing role; bats: left | right;
+# bowls: bowling style (omitted for players who do not bowl).
+version: players_v1
+
+players:
+  # Royal Challengers Bengaluru
+  "VR Iyer": { full_name: "Venkatesh Iyer", role: "Allrounder", bats: left, bowls: "Right-arm medium" }
+  "V Kohli": { full_name: "Virat Kohli", role: "Top-order batter", bats: right, bowls: "Right-arm medium" }
+  "D Padikkal": { full_name: "Devdutt Padikkal", role: "Top-order batter", bats: left, bowls: "Right-arm offbreak" }
+  "RM Patidar": { full_name: "Rajat Patidar", role: "Top-order batter", bats: right, bowls: "Right-arm offbreak", captain: true }
+  "KH Pandya": { full_name: "Krunal Pandya", role: "Allrounder", bats: left, bowls: "Slow left-arm orthodox" }
+  "TH David": { full_name: "Tim David", role: "Middle-order batter", bats: right, bowls: "Right-arm offbreak" }
+  "JM Sharma": { full_name: "Jitesh Sharma", role: "Wicketkeeper batter", bats: right, keeper: true }
+  "R Shepherd": { full_name: "Romario Shepherd", role: "Bowling allrounder", bats: right, bowls: "Right-arm fast-medium" }
+  "B Kumar": { full_name: "Bhuvneshwar Kumar", role: "Bowler", bats: right, bowls: "Right-arm medium" }
+  "JR Hazlewood": { full_name: "Josh Hazlewood", role: "Bowler", bats: left, bowls: "Right-arm fast-medium" }
+  "Rasikh Salam": { full_name: "Rasikh Salam", role: "Bowler", bats: right, bowls: "Right-arm fast-medium" }
+  "JA Duffy": { full_name: "Jacob Duffy", role: "Bowler", bats: right, bowls: "Right-arm fast-medium" }
+  # Gujarat Titans
+  "B Sai Sudharsan": { full_name: "Sai Sudharsan", role: "Top-order batter", bats: left, bowls: "Legbreak" }
+  "Shubman Gill": { full_name: "Shubman Gill", role: "Top-order batter", bats: right, bowls: "Right-arm offbreak", captain: true }
+  "N Sindhu": { full_name: "Nishant Sindhu", role: "Allrounder", bats: left, bowls: "Slow left-arm orthodox" }
+  "JC Buttler": { full_name: "Jos Buttler", role: "Wicketkeeper batter", bats: right, keeper: true }
+  "Washington Sundar": { full_name: "Washington Sundar", role: "Bowling allrounder", bats: left, bowls: "Right-arm offbreak" }
+  "Arshad Khan": { full_name: "Arshad Khan", role: "Bowler", bats: left, bowls: "Left-arm fast-medium" }
+  "R Tewatia": { full_name: "Rahul Tewatia", role: "Allrounder", bats: left, bowls: "Legbreak" }
+  "JO Holder": { full_name: "Jason Holder", role: "Bowling allrounder", bats: right, bowls: "Right-arm medium-fast" }
+  "Rashid Khan": { full_name: "Rashid Khan", role: "Bowling allrounder", bats: right, bowls: "Legbreak googly" }
+  "K Rabada": { full_name: "Kagiso Rabada", role: "Bowler", bats: left, bowls: "Right-arm fast" }
+  "Mohammed Siraj": { full_name: "Mohammed Siraj", role: "Bowler", bats: right, bowls: "Right-arm fast" }
+  "M Prasidh Krishna": { full_name: "Prasidh Krishna", role: "Bowler", bats: right, bowls: "Right-arm fast-medium" }

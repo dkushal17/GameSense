@@ -1,0 +1,97 @@
+# Venue & Conditions (A0, ADR 0012). Prototype match only.
+version: conditions_v1
+
+# Bowling style -> type. A style is pace if it contains a pace word, else spin if it
+# contains a spin word; otherwise (or with no style) the bowler is "unknown".
+pace_words: [fast, medium]
+spin_words: [spin, break, orthodox, googly, chinaman, slow]
+
+# Below this many legal balls a split is shown as "small sample".
+min_balls_for_rates: 120
+
+# Prototype fallback when original pitch report data is unavailable (PA.8, ADR 0012).
+pitch_defaults:
+  number: 6
+  soil: Mixed red and black soil
+  appearance: Flat and even
+  grass_cover: Light, sparse grass (rolled flat)
+  moisture: Low surface moisture, dry underneath
+  expected_pace: Even bounce, slightly slower as the innings wears
+  expected_spin: Moderate grip for spinners in the middle overs
+  reporters: Pre-match inspection
+  source_label: Ground report
+  quote: Even surface with minimal moisture; batters can score freely early before pace off becomes effective.
+  quote_source_label: Pre-match report
+  batting_first: A dry, rolled surface rewards batters who get set in the powerplay and take pace off into account later.
+  chasing: Dew and a settled surface later can ease timing; bowlers should hit hard lengths early.
+
+# Explainable dew-risk heuristic (PA.11, A0). Illustrative, unvalidated heuristic —
+# not a scientific prediction model or an exact probability.
+dew_risk:
+  thresholds:
+    spread_low_c: 2.0      # (air_temp - dew_point) <= 2.0°C -> +spread_low_points
+    spread_mid_c: 5.0      # 2.0°C < spread <= 5.0°C -> +spread_mid_points; > 5.0°C -> 0
+    wind_below_kmh: 5.0    # wind_speed_kmh < 5.0 -> +wind_points
+  points:
+    spread_low: 3
+    spread_mid: 2
+    wind_calm: 1
+    nighttime: 1
+  bands:
+    - { name: Low, min: 0, max: 1 }
+    - { name: Moderate, min: 2, max: 3 }
+    - { name: High, min: 4, max: 5 }
+  limitations:
+    - Historical model-based weather data (reanalysis/grid), not direct measurements inside the stadium.
+    - Illustrative, unvalidated heuristic score (0-5) rather than a scientific prediction model or exact dew probability.
+    - Relative humidity and cloud cover are shown for context only and are excluded from scoring because humidity is physically coupled with dew point.
+    - Stadium microclimate, grass length, and ground staff treatments (such as anti-dew spray or super-soppers) are not represented in gridded archive weather.
+  tactical_implications:
+    Low:
+      - area: Spinner grip and control
+        guidance: Dry seam and surface keep standard finger and wrist traction available; spinners can challenge both edges if the pitch offers turn.
+      - area: Pace bowling variations
+        guidance: Dry leather preserves seam definition for conventional swing, cutters, and back-of-the-hand slower balls.
+      - area: Fielding and catching
+        guidance: Dry ball and turf reduce skidding and slippage risk on high catches and boundary intercepts.
+      - area: Outfield behaviour
+        guidance: Outfield pace reflects surface grass and hardness rather than surface moisture acceleration.
+      - area: Bowling changes
+        guidance: Rotate pace and spin matchups based on pitch wear and batter strengths without holding bowlers back solely for dew.
+      - area: Chasing conditions
+        guidance: Little moisture-driven batting advantage is implied from weather alone; chase difficulty still hinges on scoreboard pressure and pitch wear.
+      - area: Captaincy decisions
+        guidance: Bowling matchups do not require early protective rotation against a wet ball unless on-field feedback changes.
+    Moderate:
+      - area: Spinner grip and control
+        guidance: Borderline temperature-dew point spread may bring mild late evening moisture; monitor wrist and seam drying between deliveries.
+      - area: Pace bowling variations
+        guidance: Cutters may start gripping less consistently if surface moisture begins forming, favouring hard lengths and straighter yorkers.
+      - area: Fielding and catching
+        guidance: Keep drying towels ready in the ring in case light moisture develops on the ball or outfield grass.
+      - area: Outfield behaviour
+        guidance: Even light surface film can quicken balls across the Bermuda grass late in the evening.
+      - area: Bowling changes
+        guidance: Reassess finger-spin vs pace-off matchups over by over if seam tackiness starts fading.
+      - area: Chasing conditions
+        guidance: Moderate risk indicates conditions are closer to condensation threshold, though dew presence still requires on-field confirmation.
+      - area: Captaincy decisions
+        guidance: Watch for umpire or bowler towel use before assuming wet-ball tactics or delaying spin overs.
+    High:
+      - area: Spinner grip and control
+        guidance: High moisture potential increases the chance of a slick seam, making flight, loop, and sharp drift harder to control consistently.
+      - area: Pace bowling variations
+        guidance: Wet leather reduces friction for cutters and wide slower balls; seamers typically lean on pace-on hard lengths, fuller yorkers, or wide yorkers.
+      - area: Fielding and catching
+        guidance: Wet ball and damp outfield heighten the risk of slips on boundary stops and mistimed high or flat catches.
+      - area: Outfield behaviour
+        guidance: Heavy surface dew accelerates the ball toward the fence and softens stopping power near the rope.
+      - area: Bowling changes
+        guidance: Bring defensive boundary-protection overs from fast seamers or wide yorker specialists forward if a wet ball limits spin turn.
+      - area: Chasing conditions
+        guidance: High dew risk can ease timing under lights if a wet ball stops gripping off the surface, aiding batters in timing true bounce.
+      - area: Captaincy decisions
+        guidance: Bowl spin overs earlier while the ball stays drier if moisture emerges, and assign experienced wet-ball death bowlers late on.
+    Unavailable:
+      - area: Data coverage
+        guidance: Required hourly meteorological inputs are missing or invalid for this timestamp; tactical implications cannot be estimated without fabricating weather values.

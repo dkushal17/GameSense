@@ -1,0 +1,13 @@
+# Win probability (B12) - see docs/prd-trd.md §2.8a and ADR 0005.
+# Transparent formula, not a trained model. Checked against the 20 fixture matches
+# with: python -m cricinsights.entrypoints.cli.win_probability_check
+version: win_probability_v1
+
+formats:
+  T20:
+    # 206 / 120: mean first-innings total of the 20 fixture matches (IPL 2025-26).
+    # Brier on those matches: 0.185 vs 0.25 for always-50% (PT.21).
+    runs_per_ball: 1.72
+    wicket_exponent: 0.5         # E scales with (wickets in hand / 10) ** exponent
+    spread_per_sqrt_ball: 3.0    # sigma = spread_per_sqrt_ball * sqrt(balls left) + spread_floor
+    spread_floor: 4.0

@@ -1,0 +1,49 @@
+[importlinter]
+root_package = cricinsights
+include_external_packages = True
+
+[importlinter:contract:layers]
+name = Hexagonal layers (entrypoints -> adapters -> application -> domain)
+type = layers
+layers =
+    cricinsights.entrypoints
+    cricinsights.adapters
+    cricinsights.application
+    cricinsights.domain
+
+[importlinter:contract:pure-domain]
+name = Domain is pure (stdlib only)
+type = forbidden
+source_modules =
+    cricinsights.domain
+forbidden_modules =
+    fastapi
+    starlette
+    pydantic
+    pydantic_settings
+    sqlalchemy
+    alembic
+    psycopg
+    redis
+    httpx
+    requests
+    pandas
+    yaml
+    uvicorn
+
+[importlinter:contract:application-no-infra]
+name = Application uses ports only (no DB, Redis, HTTP or web framework)
+type = forbidden
+source_modules =
+    cricinsights.application
+forbidden_modules =
+    fastapi
+    starlette
+    sqlalchemy
+    alembic
+    psycopg
+    redis
+    httpx
+    requests
+    pandas
+    uvicorn

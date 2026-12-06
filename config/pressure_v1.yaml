@@ -1,0 +1,41 @@
+# Pressure Index (B8) — see docs/prd-trd.md §2.8.
+# PI = 100 × (D·wD + B·wB + R·wR + W·wW), recomputed after every legal delivery.
+version: pressure_v1
+
+weights:            # must sum to 1.0
+  D: 0.25           # dot-ball streak
+  B: 0.25           # boundary drought
+  R: 0.35           # rate gap (chase: RRR − CRR; batting first: par − CRR)
+  W: 0.15           # recent wickets
+
+caps:
+  dots: 6           # D = min(consecutive dots / dots, 1)
+  drought: 18       # B = min(legal balls since last boundary / drought, 1)
+  rrr_gap: 6        # chase: R = clamp((RRR − CRR) / rrr_gap, 0, 1)
+  par_gap: 4        # batting first: R = clamp((par − CRR) / par_gap, 0, 1)
+  wickets_window: 30  # legal balls looked back for W
+  wickets_cap: 3    # W = min(wickets in window / wickets_cap, 1)
+
+bands:              # inclusive integer ranges, contiguous over 0–100
+  - { name: Low, min: 0, max: 30 }
+  - { name: Building, min: 31, max: 55 }
+  - { name: High, min: 56, max: 75 }
+  - { name: Extreme, min: 76, max: 100 }
+
+par_run_rates:      # batting-first par run rate per format (venue averages come later)
+  T20: 8.0
+
+# Band-change reason: "Pressure {band}: {driver 1}, {driver 2}." from the top 2 weighted components.
+reasons:
+  headline: "Pressure {band}: {drivers}."
+  separator: ", "
+  max_drivers: 2
+  calm: "runs flowing freely"
+  dots: "{count} dot balls in a row"
+  dot: "a dot ball"
+  drought: "{count} balls without a boundary"
+  chase_gap: "RRR {gap} above CRR"
+  par_gap: "run rate {gap} below par"
+  out_of_balls: "no balls left"
+  wickets: "{count} wickets in the last {window} balls"
+  wicket: "a wicket in the last {window} balls"

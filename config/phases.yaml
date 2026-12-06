@@ -1,0 +1,17 @@
+# Match phase boundaries per format (inclusive, 1-based over numbers).
+# Used by Field View filters (B7) and phase-aware views. MVP covers T20 only.
+version: 1
+
+formats:
+  T20:
+    total_overs: 20
+    phases:
+      - name: powerplay
+        first_over: 1
+        last_over: 6
+      - name: middle
+        first_over: 7
+        last_over: 15
+      - name: death
+        first_over: 16
+        last_over: 20

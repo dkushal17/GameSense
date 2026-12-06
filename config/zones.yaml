@@ -1,0 +1,44 @@
+# Field View zones (B7) — see docs/prd-trd.md §2.7 and ADR 0009.
+# Sectors for a RIGHT-handed batter seen from behind the keeper: 0° = straight down the
+# ground (towards the bowler), angles run clockwise, so the off side is on the right.
+# Left-handers are mirrored (angle -> 360 - angle). Together the sectors must cover 360°.
+version: zones_v1
+
+zones:
+  - { id: 1,  name: "Straight",            from: 348.75, to: 11.25 }
+  - { id: 2,  name: "Long-off",            from: 11.25,  to: 33.75 }
+  - { id: 3,  name: "Extra cover",         from: 33.75,  to: 56.25 }
+  - { id: 4,  name: "Cover",               from: 56.25,  to: 78.75 }
+  - { id: 5,  name: "Point",               from: 78.75,  to: 101.25 }
+  - { id: 6,  name: "Backward point",      from: 101.25, to: 123.75 }
+  - { id: 7,  name: "Third man",           from: 123.75, to: 146.25 }
+  - { id: 8,  name: "Slips",               from: 146.25, to: 168.75 }
+  - { id: 9,  name: "Behind the keeper",   from: 168.75, to: 191.25 }
+  - { id: 10, name: "Fine leg",            from: 191.25, to: 213.75 }
+  - { id: 11, name: "Long leg",            from: 213.75, to: 236.25 }
+  - { id: 12, name: "Backward square leg", from: 236.25, to: 258.75 }
+  - { id: 13, name: "Square leg",          from: 258.75, to: 281.25 }
+  - { id: 14, name: "Mid-wicket",          from: 281.25, to: 303.75 }
+  - { id: 15, name: "Cow corner",          from: 303.75, to: 326.25 }
+  - { id: 16, name: "Long-on",             from: 326.25, to: 348.75 }
+
+# Distances as a fraction of the boundary radius (1.0 = the rope).
+inner_ring: 0.5         # the 30-yard circle
+draw:
+  inner: 0.36           # a shot that stayed inside the ring
+  outer: 0.8            # reached the outfield
+  four: 1.0             # to the rope
+  six: 1.1              # over it
+  spread_degrees: 14    # per-ball spread inside a zone (deterministic) so lines do not stack
+  spread_distance: 0.08
+
+# Typical Narendra Modi Stadium boundary dimensions (illustrative; rope varies by centre strip).
+boundary:
+  straight_m: 75
+  behind_m: 68
+  off_square_m: 71
+  leg_square_m: 71
+  inner_ring_m: 27.4
+  pitch_length_m: 20.12
+  illustrative: true
+  note: "Typical stadium dimensions (illustrative; exact rope placement varies by strip)."

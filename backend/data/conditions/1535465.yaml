@@ -1,0 +1,46 @@
+# Match timeline milestones and verified on-field dew observations (PA.11, ADR 0012).
+# Prototype match: IPL 2026 Final — Gujarat Titans vs Royal Challengers Bengaluru.
+match_id_key: "1535465"
+timezone: Asia/Kolkata
+scheduled_start: "2026-05-31T19:30:00+05:30"
+delivery_timestamps_available: false
+timeline_note: >-
+  Per-delivery wall-clock timestamps are unavailable in the ball-by-ball data and commentary;
+  delivery timestamps are estimated by linear interpolation between verified
+  innings start and end milestones.
+
+innings:
+  - innings_no: 1
+    seq_start: 1
+    seq_end: 124
+    start: "2026-05-31T19:32:00+05:30"
+    end: "2026-05-31T21:18:00+05:30"
+    source: ESPNcricinfo play-by-play timing milestones (ADR 0012)
+  - innings_no: 2
+    seq_start: 125
+    seq_end: 233
+    start: "2026-05-31T21:45:00+05:30"
+    end: "2026-05-31T23:26:00+05:30"
+    source: ESPNcricinfo play-by-play timing milestones (ADR 0012)
+
+innings_break:
+  start: "2026-05-31T21:18:00+05:30"
+  end: "2026-05-31T21:45:00+05:30"
+
+dew_observations_status: "On-field dew not confirmed."
+
+checked_sources:
+  - label: Official IPL Match Centre
+    url: https://www.iplt20.com/matches/8c6b3b7b-d2c6-482e-936e-9454d7ee0eb2/More/match-details
+    note: Checked match details page; no verified on-field dew, wet outfield, or grip observation available in static payload.
+  - label: Cricbuzz Full Commentary
+    url: https://www.cricbuzz.com/live-cricket-full-commentary/155409/gt-vs-rcb-final-indian-premier-league-2026
+    note: Confirmed 31 May 2026 7:30 PM IST start; no verified live dew, wet-ball, or grip observation found in accessible commentary.
+  - label: Match Delivery Commentary (local)
+    url: ""
+    note: Inspected all 233 ball lines in backend/data/commentary/1535465.txt; zero mentions of dew, wet outfield, wet ball, or moisture-induced grip difficulty.
+  - label: Pre-match Pitch Inspection (18:52 IST)
+    url: https://www.ndtvprofit.com/sports/cricket-indian-premier-league-ipl-2026-final-rcb-vs-gt-live-score-updates-royal-challengers-bengaluru-vs-gujarat-titans-match-scorecard-result-virat-k-11571558
+    note: Pre-match expectation noted batting could ease later; treated as pre-match forecast context rather than an actual on-field dew observation.
+
+dew_observations: []

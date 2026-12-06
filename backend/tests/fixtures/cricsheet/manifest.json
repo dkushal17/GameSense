@@ -1,0 +1,589 @@
+{
+  "source": "https://cricsheet.org/downloads/ipl_json.zip",
+  "license": "ODC-By 1.0 (Open Data Commons Attribution) - data from Cricsheet (cricsheet.org)",
+  "format_version": "1.3.0",
+  "selection": "20 most recent completed IPL T20 matches: 2 innings, decided result, no D/L method, no super over, no penalty runs",
+  "totals_note": "Innings totals computed from Cricsheet delivery data (runs.total sum; wickets exclude retired hurt/not out). Used as expected values in P1.10.",
+  "matches": [
+    {
+      "file": "1535465.json",
+      "match_id": "1535465",
+      "date": "2026-05-31",
+      "teams": [
+        "Gujarat Titans",
+        "Royal Challengers Bengaluru"
+      ],
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Royal Challengers Bengaluru",
+      "innings": [
+        {
+          "team": "Gujarat Titans",
+          "runs": 155,
+          "wickets": 8,
+          "extras": 5,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Royal Challengers Bengaluru",
+          "runs": 161,
+          "wickets": 5,
+          "extras": 2,
+          "overs": "18.0",
+          "legal_balls": 108
+        }
+      ]
+    },
+    {
+      "file": "1535464.json",
+      "match_id": "1535464",
+      "date": "2026-05-29",
+      "teams": [
+        "Rajasthan Royals",
+        "Gujarat Titans"
+      ],
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Gujarat Titans",
+      "innings": [
+        {
+          "team": "Rajasthan Royals",
+          "runs": 214,
+          "wickets": 6,
+          "extras": 6,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Gujarat Titans",
+          "runs": 219,
+          "wickets": 3,
+          "extras": 15,
+          "overs": "18.4",
+          "legal_balls": 112
+        }
+      ]
+    },
+    {
+      "file": "1535463.json",
+      "match_id": "1535463",
+      "date": "2026-05-27",
+      "teams": [
+        "Rajasthan Royals",
+        "Sunrisers Hyderabad"
+      ],
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Rajasthan Royals",
+      "innings": [
+        {
+          "team": "Rajasthan Royals",
+          "runs": 243,
+          "wickets": 8,
+          "extras": 6,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Sunrisers Hyderabad",
+          "runs": 196,
+          "wickets": 10,
+          "extras": 16,
+          "overs": "19.2",
+          "legal_balls": 116
+        }
+      ]
+    },
+    {
+      "file": "1535462.json",
+      "match_id": "1535462",
+      "date": "2026-05-26",
+      "teams": [
+        "Royal Challengers Bengaluru",
+        "Gujarat Titans"
+      ],
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Royal Challengers Bengaluru",
+      "innings": [
+        {
+          "team": "Royal Challengers Bengaluru",
+          "runs": 254,
+          "wickets": 5,
+          "extras": 7,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Gujarat Titans",
+          "runs": 162,
+          "wickets": 10,
+          "extras": 8,
+          "overs": "19.3",
+          "legal_balls": 117
+        }
+      ]
+    },
+    {
+      "file": "1529313.json",
+      "match_id": "1529313",
+      "date": "2026-05-24",
+      "teams": [
+        "Delhi Capitals",
+        "Kolkata Knight Riders"
+      ],
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Delhi Capitals",
+      "innings": [
+        {
+          "team": "Delhi Capitals",
+          "runs": 203,
+          "wickets": 5,
+          "extras": 12,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Kolkata Knight Riders",
+          "runs": 163,
+          "wickets": 10,
+          "extras": 5,
+          "overs": "18.4",
+          "legal_balls": 112
+        }
+      ]
+    },
+    {
+      "file": "1529312.json",
+      "match_id": "1529312",
+      "date": "2026-05-24",
+      "teams": [
+        "Rajasthan Royals",
+        "Mumbai Indians"
+      ],
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "innings": [
+        {
+          "team": "Rajasthan Royals",
+          "runs": 205,
+          "wickets": 8,
+          "extras": 9,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Mumbai Indians",
+          "runs": 175,
+          "wickets": 9,
+          "extras": 5,
+          "overs": "20.0",
+          "legal_balls": 120
+        }
+      ]
+    },
+    {
+      "file": "1529311.json",
+      "match_id": "1529311",
+      "date": "2026-05-23",
+      "teams": [
+        "Lucknow Super Giants",
+        "Punjab Kings"
+      ],
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Punjab Kings",
+      "innings": [
+        {
+          "team": "Lucknow Super Giants",
+          "runs": 196,
+          "wickets": 6,
+          "extras": 10,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Punjab Kings",
+          "runs": 200,
+          "wickets": 3,
+          "extras": 3,
+          "overs": "18.0",
+          "legal_balls": 108
+        }
+      ]
+    },
+    {
+      "file": "1529310.json",
+      "match_id": "1529310",
+      "date": "2026-05-22",
+      "teams": [
+        "Sunrisers Hyderabad",
+        "Royal Challengers Bengaluru"
+      ],
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "innings": [
+        {
+          "team": "Sunrisers Hyderabad",
+          "runs": 255,
+          "wickets": 4,
+          "extras": 14,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Royal Challengers Bengaluru",
+          "runs": 200,
+          "wickets": 4,
+          "extras": 8,
+          "overs": "20.0",
+          "legal_balls": 120
+        }
+      ]
+    },
+    {
+      "file": "1529309.json",
+      "match_id": "1529309",
+      "date": "2026-05-21",
+      "teams": [
+        "Gujarat Titans",
+        "Chennai Super Kings"
+      ],
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "innings": [
+        {
+          "team": "Gujarat Titans",
+          "runs": 229,
+          "wickets": 4,
+          "extras": 17,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Chennai Super Kings",
+          "runs": 140,
+          "wickets": 10,
+          "extras": 4,
+          "overs": "13.4",
+          "legal_balls": 82
+        }
+      ]
+    },
+    {
+      "file": "1529308.json",
+      "match_id": "1529308",
+      "date": "2026-05-20",
+      "teams": [
+        "Mumbai Indians",
+        "Kolkata Knight Riders"
+      ],
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "innings": [
+        {
+          "team": "Mumbai Indians",
+          "runs": 147,
+          "wickets": 8,
+          "extras": 9,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Kolkata Knight Riders",
+          "runs": 148,
+          "wickets": 6,
+          "extras": 6,
+          "overs": "18.5",
+          "legal_balls": 113
+        }
+      ]
+    },
+    {
+      "file": "1529307.json",
+      "match_id": "1529307",
+      "date": "2026-05-19",
+      "teams": [
+        "Lucknow Super Giants",
+        "Rajasthan Royals"
+      ],
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "innings": [
+        {
+          "team": "Lucknow Super Giants",
+          "runs": 220,
+          "wickets": 5,
+          "extras": 13,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Rajasthan Royals",
+          "runs": 225,
+          "wickets": 3,
+          "extras": 13,
+          "overs": "19.1",
+          "legal_balls": 115
+        }
+      ]
+    },
+    {
+      "file": "1529306.json",
+      "match_id": "1529306",
+      "date": "2026-05-18",
+      "teams": [
+        "Chennai Super Kings",
+        "Sunrisers Hyderabad"
+      ],
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "innings": [
+        {
+          "team": "Chennai Super Kings",
+          "runs": 180,
+          "wickets": 7,
+          "extras": 9,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Sunrisers Hyderabad",
+          "runs": 181,
+          "wickets": 5,
+          "extras": 6,
+          "overs": "19.0",
+          "legal_balls": 114
+        }
+      ]
+    },
+    {
+      "file": "1529305.json",
+      "match_id": "1529305",
+      "date": "2026-05-17",
+      "teams": [
+        "Rajasthan Royals",
+        "Delhi Capitals"
+      ],
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Capitals",
+      "innings": [
+        {
+          "team": "Rajasthan Royals",
+          "runs": 193,
+          "wickets": 8,
+          "extras": 8,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Delhi Capitals",
+          "runs": 197,
+          "wickets": 5,
+          "extras": 16,
+          "overs": "19.2",
+          "legal_balls": 116
+        }
+      ]
+    },
+    {
+      "file": "1529304.json",
+      "match_id": "1529304",
+      "date": "2026-05-17",
+      "teams": [
+        "Royal Challengers Bengaluru",
+        "Punjab Kings"
+      ],
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Royal Challengers Bengaluru",
+      "innings": [
+        {
+          "team": "Royal Challengers Bengaluru",
+          "runs": 222,
+          "wickets": 4,
+          "extras": 7,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Punjab Kings",
+          "runs": 199,
+          "wickets": 8,
+          "extras": 12,
+          "overs": "20.0",
+          "legal_balls": 120
+        }
+      ]
+    },
+    {
+      "file": "1529303.json",
+      "match_id": "1529303",
+      "date": "2026-05-16",
+      "teams": [
+        "Kolkata Knight Riders",
+        "Gujarat Titans"
+      ],
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "innings": [
+        {
+          "team": "Kolkata Knight Riders",
+          "runs": 247,
+          "wickets": 2,
+          "extras": 6,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Gujarat Titans",
+          "runs": 218,
+          "wickets": 4,
+          "extras": 20,
+          "overs": "20.0",
+          "legal_balls": 120
+        }
+      ]
+    },
+    {
+      "file": "1529302.json",
+      "match_id": "1529302",
+      "date": "2026-05-15",
+      "teams": [
+        "Chennai Super Kings",
+        "Lucknow Super Giants"
+      ],
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "innings": [
+        {
+          "team": "Chennai Super Kings",
+          "runs": 187,
+          "wickets": 5,
+          "extras": 7,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Lucknow Super Giants",
+          "runs": 188,
+          "wickets": 3,
+          "extras": 10,
+          "overs": "16.4",
+          "legal_balls": 100
+        }
+      ]
+    },
+    {
+      "file": "1529301.json",
+      "match_id": "1529301",
+      "date": "2026-05-14",
+      "teams": [
+        "Punjab Kings",
+        "Mumbai Indians"
+      ],
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Mumbai Indians",
+      "innings": [
+        {
+          "team": "Punjab Kings",
+          "runs": 200,
+          "wickets": 8,
+          "extras": 13,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Mumbai Indians",
+          "runs": 205,
+          "wickets": 4,
+          "extras": 3,
+          "overs": "19.5",
+          "legal_balls": 119
+        }
+      ]
+    },
+    {
+      "file": "1529300.json",
+      "match_id": "1529300",
+      "date": "2026-05-13",
+      "teams": [
+        "Kolkata Knight Riders",
+        "Royal Challengers Bengaluru"
+      ],
+      "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+      "winner": "Royal Challengers Bengaluru",
+      "innings": [
+        {
+          "team": "Kolkata Knight Riders",
+          "runs": 192,
+          "wickets": 4,
+          "extras": 3,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Royal Challengers Bengaluru",
+          "runs": 194,
+          "wickets": 4,
+          "extras": 14,
+          "overs": "19.1",
+          "legal_balls": 115
+        }
+      ]
+    },
+    {
+      "file": "1529299.json",
+      "match_id": "1529299",
+      "date": "2026-05-12",
+      "teams": [
+        "Gujarat Titans",
+        "Sunrisers Hyderabad"
+      ],
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "innings": [
+        {
+          "team": "Gujarat Titans",
+          "runs": 168,
+          "wickets": 5,
+          "extras": 8,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Sunrisers Hyderabad",
+          "runs": 86,
+          "wickets": 10,
+          "extras": 2,
+          "overs": "14.5",
+          "legal_balls": 89
+        }
+      ]
+    },
+    {
+      "file": "1529298.json",
+      "match_id": "1529298",
+      "date": "2026-05-11",
+      "teams": [
+        "Punjab Kings",
+        "Delhi Capitals"
+      ],
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Delhi Capitals",
+      "innings": [
+        {
+          "team": "Punjab Kings",
+          "runs": 210,
+          "wickets": 5,
+          "extras": 17,
+          "overs": "20.0",
+          "legal_balls": 120
+        },
+        {
+          "team": "Delhi Capitals",
+          "runs": 216,
+          "wickets": 7,
+          "extras": 18,
+          "overs": "19.0",
+          "legal_balls": 114
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+# Bowling styles for venue history (A0, ADR 0012): Narendra Modi Stadium only.
+# Keyed by Cricsheet registry id; style from ESPNcricinfo player profiles,
+# fetched 2026-12-06. LOCAL PROTOTYPE USE ONLY: do not publish or redistribute.
+source: ESPNcricinfo player profiles (bowlStyle)
+bowlers:
+  "872b03f7": {name: "A Badoni", bowls: Right-arm offbreak}
+  "fcc21ace": {name: "A Kamboj", bowls: Right-arm medium-fast}
+  "6b19d823": {name: "A Mishra", bowls: Legbreak}
+  "96fd40ae": {name: "A Nehra", bowls: Left-arm medium-fast}
+  "acdc62f5": {name: "A Nortje", bowls: Right-arm fast}
+  "bd77eb62": {name: "A Symonds", bowls: Right-arm medium}
+  "fdcb08c2": {name: "A Uniyal", bowls: Left-arm medium}
+  "14f96089": {name: "A Zampa", bowls: Legbreak googly}
+  "2815fe50": {name: "AA Jhunjhunwala", bowls: Right-arm offbreak}
+  "66b30f71": {name: "AB Dinda", bowls: Right-arm medium-fast}
+  "f29185a1": {name: "Abhishek Sharma", bowls: Slow left-arm orthodox}
+  "864c199e": {name: "AC Voges", bowls: Slow left-arm orthodox}
+  "3edb58fc": {name: "AD Mascarenhas", bowls: Right-arm fast-medium}
+  "896d78ad": {name: "AD Mathews", bowls: Right-arm medium}
+  "bbd41817": {name: "AD Russell", bowls: Right-arm fast}
+  "6a26221c": {name: "AK Markram", bowls: Right-arm offbreak}
+  "0a67aec0": {name: "Akash Deep", bowls: Right-arm fast-medium}
+  "4bd09374": {name: "Akash Madhwal", bowls: Right-arm medium-fast}
+  "b483905d": {name: "Akash Singh", bowls: Left-arm medium-fast}
+  "9ca68676": {name: "AM Ghazanfar", bowls: Right-arm offbreak}
+  "24d94623": {name: "Ankit Sharma", bowls: Slow left-arm orthodox}
+  "69be866a": {name: "Anureet Singh", bowls: Right-arm medium}
+  "2e171977": {name: "AR Patel", bowls: Slow left-arm orthodox}
+  "44aac2f0": {name: "Arjun Tendulkar", bowls: Left-arm medium-fast}
+  "12314277": {name: "Arshad Khan", bowls: Left-arm fast-medium}
+  "244048f6": {name: "Arshdeep Singh", bowls: Left-arm medium-fast}
+  "b0946605": {name: "AS Joseph", bowls: Right-arm fast}
+  "e4cdf230": {name: "AS Roy", bowls: Slow left-arm orthodox}
+  "50c09020": {name: "Ashok Sharma", bowls: Right-arm fast}
+  "d45c29b1": {name: "Ashwani Kumar", bowls: Left-arm medium}
+  "eef2536f": {name: "Avesh Khan", bowls: Right-arm fast-medium}
+  "8f6dd463": {name: "Azmatullah Omarzai", bowls: Right-arm medium-fast}
+  "2e81a32d": {name: "B Kumar", bowls: Right-arm medium}
+  "2e11c706": {name: "BCJ Cutting", bowls: Right-arm fast-medium}
+  "b57f8a9a": {name: "BJ Hodge", bowls: Right-arm offbreak}
+  "eaa76d3c": {name: "C Green", bowls: Right-arm fast-medium}
+  "fb66ce1f": {name: "CH Morris", bowls: Right-arm fast-medium}
+  "8abdf100": {name: "CJ Anderson", bowls: Left-arm medium-fast}
+  "ffe699c0": {name: "CJ Jordan", bowls: Right-arm fast-medium}
+  "5b7ab5a9": {name: "CV Varun", bowls: Legbreak googly}
+  "aa8d28ae": {name: "D Wiese", bowls: Right-arm medium-fast}
+  "cd8d2859": {name: "DG Nalkande", bowls: Right-arm fast-medium}
+  "87e562a9": {name: "DJ Bravo", bowls: Right-arm medium}
+  "73ad96ed": {name: "DJ Hooda", bowls: Right-arm offbreak}
+  "eade4650": {name: "DJ Mitchell", bowls: Right-arm medium}
+  "23eeb873": {name: "DL Chahar", bowls: Right-arm medium}
+  "c404f58a": {name: "DP Nannes", bowls: Left-arm fast}
+  "caf69bf7": {name: "DR Sams", bowls: Left-arm fast-medium}
+  "d2a989fc": {name: "DS Kulkarni", bowls: Right-arm medium}
+  "8fd1a8f5": {name: "DW Steyn", bowls: Right-arm fast}
+  "5750bcb4": {name: "E Malinga", bowls: Right-arm fast-medium}
+  "e9c7f0d0": {name: "Fazalhaq Farooqi", bowls: Left-arm fast-medium}
+  "3204c99f": {name: "G Coetzee", bowls: Right-arm fast}
+  "b681e71e": {name: "GJ Maxwell", bowls: Right-arm offbreak}
+  "cc61ee8f": {name: "Gurjapneet Singh", bowls: Left-arm medium-fast}
+  "8b5b6769": {name: "Harbhajan Singh", bowls: Right-arm offbreak}
+  "c05edf8e": {name: "Harpreet Brar", bowls: Slow left-arm orthodox}
+  "77b1aa15": {name: "Harshit Rana", bowls: Right-arm fast}
+  "dbe50b21": {name: "HH Pandya", bowls: Right-arm medium-fast}
+  "f986ca1a": {name: "HV Patel", bowls: Right-arm medium}
+  "5bb1a1c4": {name: "I Sharma", bowls: Right-arm fast-medium}
+  "e0407c01": {name: "IC Pandey", bowls: Right-arm medium}
+  "5fa06777": {name: "IK Pathan", bowls: Left-arm medium-fast}
+  "acee4cc4": {name: "Imran Tahir", bowls: Legbreak googly}
+  "85aae393": {name: "Iqbal Abdulla", bowls: Slow left-arm orthodox}
+  "9061a703": {name: "J Little", bowls: Left-arm fast-medium}
+  "4125d931": {name: "J Suchith", bowls: Slow left-arm orthodox}
+  "dadbdb68": {name: "JA Duffy", bowls: Right-arm fast-medium}
+  "c3d35165": {name: "JA Morkel", bowls: Right-arm medium-fast}
+  "5574750c": {name: "JC Archer", bowls: Right-arm fast}
+  "1e66c162": {name: "JD Unadkat", bowls: Left-arm medium}
+  "462411b3": {name: "JJ Bumrah", bowls: Right-arm fast}
+  "0f721006": {name: "JO Holder", bowls: Right-arm medium-fast}
+  "9f961c14": {name: "Joginder Sharma", bowls: Right-arm fast-medium}
+  "4933f499": {name: "JP Behrendorff", bowls: Left-arm fast-medium}
+  "2e8994e7": {name: "JP Duminy", bowls: Right-arm offbreak}
+  "808f425a": {name: "JP Faulkner", bowls: Left-arm fast-medium}
+  "03806cf8": {name: "JR Hazlewood", bowls: Right-arm fast-medium}
+  "f6d8a7ab": {name: "K Kartikeya", bowls: Slow left-arm orthodox}
+  "fa2f1dde": {name: "K Khejroliya", bowls: Left-arm medium-fast}
+  "e62dd25d": {name: "K Rabada", bowls: Right-arm fast}
+  "531f0278": {name: "K Santokie", bowls: Left-arm medium}
+  "68c56d09": {name: "KA Jamieson", bowls: Right-arm fast-medium}
+  "a757b0d8": {name: "KA Pollard", bowls: Right-arm medium}
+  "5d2eea49": {name: "Kartik Tyagi", bowls: Right-arm fast}
+  "5b8c830e": {name: "KH Pandya", bowls: Slow left-arm orthodox}
+  "a2f46292": {name: "KK Ahmed", bowls: Left-arm fast-medium}
+  "557153ca": {name: "KK Cooper", bowls: Right-arm medium}
+  "73c18486": {name: "KR Mayers", bowls: Right-arm medium}
+  "e48a4814": {name: "Krish Bhagat", bowls: Right-arm medium}
+  "8d2c70ad": {name: "Kuldeep Yadav", bowls: Left-arm wrist-spin}
+  "119678fd": {name: "KV Sharma", bowls: Legbreak googly}
+  "dfc4d8b5": {name: "KW Richardson", bowls: Right-arm fast-medium}
+  "65b6943c": {name: "L Wood", bowls: Left-arm fast-medium}
+  "ad427b5c": {name: "Lalit Yadav", bowls: Right-arm offbreak}
+  "2f9d0389": {name: "LH Ferguson", bowls: Right-arm fast}
+  "81c36ee9": {name: "M Jansen", bowls: Left-arm fast}
+  "abfeb126": {name: "M Kartik", bowls: Slow left-arm orthodox}
+  "a9fd84fb": {name: "M Markande", bowls: Legbreak}
+  "4ba44e19": {name: "M Muralitharan", bowls: Right-arm offbreak}
+  "64839cb3": {name: "M Pathirana", bowls: Right-arm fast}
+  "85e0cf10": {name: "M Prasidh Krishna", bowls: Right-arm fast-medium}
+  "7dcb9bc9": {name: "M Shahrukh Khan", bowls: Right-arm offbreak}
+  "f24c6701": {name: "M Theekshana", bowls: Right-arm offbreak}
+  "3fb19989": {name: "MA Starc", bowls: Left-arm fast}
+  "32198ae0": {name: "MC Henriques", bowls: Right-arm fast-medium}
+  "ab89348d": {name: "MF Maharoof", bowls: Right-arm fast-medium}
+  "f5180fe6": {name: "MG Johnson", bowls: Left-arm fast}
+  "e4a0deae": {name: "MJ Santner", bowls: Slow left-arm orthodox}
+  "025c4400": {name: "MJ Suthar", bowls: Slow left-arm orthodox}
+  "26e5cabf": {name: "MK Tiwary", bowls: Legbreak googly}
+  "f0f628c7": {name: "MM Patel", bowls: Right-arm medium-fast}
+  "759ac88f": {name: "MM Sharma", bowls: Right-arm medium}
+  "8cf9814c": {name: "Mohammed Shami", bowls: Right-arm fast}
+  "2f49c897": {name: "Mohammed Siraj", bowls: Right-arm fast}
+  "c33d8116": {name: "Mohsin Khan", bowls: Left-arm medium-fast}
+  "d9273ee7": {name: "MP Stoinis", bowls: Right-arm medium}
+  "7d92277a": {name: "Mujeeb Ur Rahman", bowls: Right-arm offbreak}
+  "765a4731": {name: "Mukesh Choudhary", bowls: Left-arm medium}
+  "2cffab74": {name: "Mukesh Kumar", bowls: Right-arm medium}
+  "465aa633": {name: "N Burger", bowls: Left-arm fast-medium}
+  "fffa744b": {name: "Naman Dhir", bowls: Right-arm offbreak}
+  "aad0c365": {name: "Nithish Kumar Reddy", bowls: Right-arm medium-fast}
+  "efc04be7": {name: "Noor Ahmad", bowls: Left-arm wrist-spin}
+  "529eb9e0": {name: "OC McCoy", bowls: Left-arm fast-medium}
+  "cedc1d9a": {name: "P Suyal", bowls: Left-arm medium}
+  "08548b13": {name: "PHKD Mendis", bowls: Right-arm offbreak}
+  "ded9240e": {name: "PJ Cummins", bowls: Right-arm fast}
+  "9fc0ef64": {name: "PJ Sangwan", bowls: Left-arm medium}
+  "98ae73b1": {name: "PP Chawla", bowls: Legbreak}
+  "ece7b6b3": {name: "PP Hinge", bowls: Right-arm medium-fast}
+  "6c6591ab": {name: "PP Ojha", bowls: Slow left-arm orthodox}
+  "6aed7e79": {name: "PV Tambe", bowls: Legbreak}
+  "c27b5a0e": {name: "PVSN Raju", bowls: Right-arm medium-fast}
+  "a97c8ec2": {name: "PWH de Silva", bowls: Legbreak}
+  "495d42a5": {name: "R Ashwin", bowls: Right-arm offbreak}
+  "33a364a6": {name: "R Bhatia", bowls: Right-arm medium-fast}
+  "04a418e8": {name: "R Parag", bowls: Right-arm offbreak}
+  "c7a995d3": {name: "R Sai Kishore", bowls: Slow left-arm orthodox}
+  "5d9a1a73": {name: "R Sharma", bowls: Legbreak googly}
+  "c5aef772": {name: "R Shepherd", bowls: Right-arm fast-medium}
+  "de4b0555": {name: "R Shukla", bowls: Right-arm medium}
+  "39a2dfa8": {name: "R Tewatia", bowls: Legbreak}
+  "41eb4a4f": {name: "R Vinay Kumar", bowls: Right-arm medium}
+  "fe93fd9d": {name: "RA Jadeja", bowls: Slow left-arm orthodox}
+  "be24ead0": {name: "Ramandeep Singh", bowls: Right-arm medium}
+  "5f547c8b": {name: "Rashid Khan", bowls: Legbreak googly}
+  "b8527c3d": {name: "Rasikh Salam", bowls: Right-arm fast-medium}
+  "df064e1a": {name: "Ravi Bishnoi", bowls: Legbreak googly}
+  "740742ef": {name: "RG Sharma", bowls: Right-arm offbreak}
+  "8db7f47f": {name: "RJW Topley", bowls: Left-arm fast-medium}
+  "4ec07775": {name: "RN ten Doeschate", bowls: Right-arm medium-fast}
+  "64775749": {name: "RP Meredith", bowls: Right-arm fast}
+  "c3d1402f": {name: "RP Singh", bowls: Left-arm fast-medium}
+  "c3c92b42": {name: "RS Hangargekar", bowls: Right-arm fast-medium}
+  "a4e37e47": {name: "S Dube", bowls: Right-arm medium}
+  "7a8bd078": {name: "S Gopal", bowls: Legbreak}
+  "dcf81436": {name: "S Kaul", bowls: Right-arm medium}
+  "fb693839": {name: "S Ladda", bowls: Legbreak}
+  "9d80c5e1": {name: "S Nadeem", bowls: Slow left-arm orthodox}
+  "287686fd": {name: "S Narwal", bowls: Right-arm medium}
+  "cdc6bdba": {name: "S Sandeep Warrier", bowls: Right-arm medium}
+  "280fff14": {name: "Sakib Hussain", bowls: Right-arm medium}
+  "ce820073": {name: "Sandeep Sharma", bowls: Right-arm medium}
+  "c8179c68": {name: "SB Jakati", bowls: Slow left-arm orthodox}
+  "4f629497": {name: "SE Bond", bowls: Right-arm fast}
+  "83c3e8e3": {name: "SH Johnson", bowls: Left-arm fast}
+  "f9e6e7ef": {name: "Shahbaz Ahmed", bowls: Slow left-arm orthodox}
+  "7dc35884": {name: "Shakib Al Hasan", bowls: Slow left-arm orthodox}
+  "c38d3503": {name: "Shivam Mavi", bowls: Right-arm fast-medium}
+  "6f49cc6e": {name: "Shivam Sharma", bowls: Right-arm offbreak}
+  "7b44eb3e": {name: "Shivang Kumar", bowls: Left-arm wrist-spin}
+  "26d041c4": {name: "Sikandar Raza", bowls: Right-arm offbreak}
+  "30df8c66": {name: "Simarjeet Singh", bowls: Right-arm medium-fast}
+  "1dc12ab9": {name: "SK Raina", bowls: Right-arm offbreak}
+  "3d7e087f": {name: "SK Trivedi", bowls: Right-arm medium}
+  "bb18be76": {name: "SK Warne", bowls: Legbreak googly}
+  "a12e1d51": {name: "SL Malinga", bowls: Right-arm fast}
+  "e94915e6": {name: "SM Curran", bowls: Left-arm medium-fast}
+  "1abb78f8": {name: "SN Thakur", bowls: Right-arm medium}
+  "9d430b40": {name: "SP Narine", bowls: Right-arm offbreak}
+  "4329fbb5": {name: "SR Watson", bowls: Right-arm fast-medium}
+  "bd17b45f": {name: "STR Binny", bowls: Right-arm medium}
+  "9440ef41": {name: "Suyash Sharma", bowls: Legbreak googly}
+  "addfb70e": {name: "SW Tait", bowls: Right-arm fast}
+  "983f2f61": {name: "Swapnil Singh", bowls: Slow left-arm orthodox}
+  "9d704f6f": {name: "SZ Mulani", bowls: Slow left-arm orthodox}
+  "ce794613": {name: "T Natarajan", bowls: Left-arm medium}
+  "85b3fab2": {name: "T Stubbs", bowls: Right-arm offbreak}
+  "b2ae53f5": {name: "T Thushara", bowls: Left-arm fast-medium}
+  "a818c1be": {name: "TA Boult", bowls: Left-arm fast-medium}
+  "13c35c9e": {name: "TG Southee", bowls: Right-arm medium-fast}
+  "12b610c2": {name: "TM Head", bowls: Right-arm offbreak}
+  "46a9bea1": {name: "TU Deshpande", bowls: Right-arm medium-fast}
+  "cc1e8c68": {name: "UT Yadav", bowls: Right-arm fast}
+  "ba607b88": {name: "V Kohli", bowls: Right-arm medium}
+  "5ffc0565": {name: "V Nigam", bowls: Legbreak}
+  "03a83c50": {name: "V Viyaskanth", bowls: Legbreak}
+  "7c3b3b78": {name: "VG Arora", bowls: Right-arm fast-medium}
+  "54e52590": {name: "Vijaykumar Vyshak", bowls: Right-arm medium}
+  "cb9b8664": {name: "W O'Rourke", bowls: Right-arm fast}
+  "f19ccfad": {name: "Washington Sundar", bowls: Right-arm offbreak}
+  "bcce309e": {name: "WPUJC Vaas", bowls: Left-arm fast-medium}
+  "3b53243a": {name: "XC Bartlett", bowls: Right-arm fast-medium}
+  "7210d461": {name: "Yash Dayal", bowls: Left-arm medium-fast}
+  "4b31f3a3": {name: "Yash Thakur", bowls: Right-arm fast-medium}
+  "3c6ffae8": {name: "YK Pathan", bowls: Right-arm offbreak}
+  "57ee1fde": {name: "YS Chahal", bowls: Legbreak googly}
+  "36619795": {name: "Zeeshan Ansari", bowls: Legbreak googly}

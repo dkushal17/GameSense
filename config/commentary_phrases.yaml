@@ -1,0 +1,73 @@
+# Commentary -> field zone (B7 fallback, PRD §4.6, ADR 0009). Zone ids: config/zones.yaml.
+# Text is lower-cased, hyphens become spaces; the longest phrase wins where phrases overlap.
+version: phrases_v1
+
+# Fielding positions and directions (batter-relative: "cover" is cover for a left-hander too).
+positions:
+  "down the ground":          { zone: 1,  depth: outer }
+  "past the bowler":          { zone: 1,  depth: inner }
+  "back to the bowler":       { zone: 1,  depth: inner }
+  "over the bowler":          { zone: 1,  depth: outer }
+  "bowler's head":            { zone: 1,  depth: outer }
+  "sightscreen":              { zone: 1,  depth: outer }
+  "long off":                 { zone: 2,  depth: outer }
+  "mid off":                  { zone: 2,  depth: inner }
+  "wide long off":            { zone: 3,  depth: outer }
+  "extra cover":              { zone: 3,  depth: inner }
+  "extra cover boundary":     { zone: 3,  depth: outer }
+  "cover":                    { zone: 4,  depth: inner }
+  "covers":                   { zone: 4,  depth: inner }
+  "sweeper cover":            { zone: 4,  depth: outer }
+  "cover point":              { zone: 5,  depth: inner }
+  "point":                    { zone: 5,  depth: inner }
+  "square on the off side":   { zone: 5,  depth: inner }
+  "backward point":           { zone: 6,  depth: inner }
+  "gully":                    { zone: 7,  depth: inner }
+  "third man":                { zone: 7,  depth: outer }
+  "short third man":          { zone: 7,  depth: inner }
+  "fine third man":           { zone: 8,  depth: outer }
+  "slip":                     { zone: 8,  depth: inner }
+  "slips":                    { zone: 8,  depth: inner }
+  "keeper":                   { zone: 9,  depth: inner }
+  "wicketkeeper":             { zone: 9,  depth: inner }
+  "behind the keeper":        { zone: 9,  depth: outer }
+  "over the keeper":          { zone: 9,  depth: outer }
+  "fine leg":                 { zone: 10, depth: outer }
+  "short fine leg":           { zone: 10, depth: inner }
+  "leg slip":                 { zone: 10, depth: inner }
+  "long leg":                 { zone: 11, depth: outer }
+  "backward square leg":      { zone: 12, depth: inner }
+  "backward square":          { zone: 12, depth: inner }
+  "behind square":            { zone: 12, depth: inner }
+  "square leg":               { zone: 13, depth: inner }
+  "square on the leg side":   { zone: 13, depth: inner }
+  "mid wicket":               { zone: 14, depth: inner }
+  "midwicket":                { zone: 14, depth: inner }
+  "cow corner":               { zone: 15, depth: outer }
+  "wide long on":             { zone: 15, depth: outer }
+  "wide of mid on":           { zone: 15, depth: inner }
+  "long on":                  { zone: 16, depth: outer }
+  "mid on":                   { zone: 16, depth: inner }
+
+# Only used when no position above is named.
+fallbacks:
+  "straight":                 { zone: 1,  depth: inner }   # also "straight bat": weak
+  "ramp":                     { zone: 9,  depth: outer }
+  "scoop":                    { zone: 9,  depth: outer }
+  "leg side":                 { zone: 13, depth: inner }
+  "on side":                  { zone: 13, depth: inner }
+  "off side":                 { zone: 5,  depth: inner }
+
+# A position right after one of these is where the ball went ("through cover",
+# "caught at long-on"); otherwise the first position named is used.
+direction_words: [through, past, to, towards, toward, over, behind, into, wide of, finer than, straight to, in front of, beyond]
+# Weaker: often name a fielder rather than where the ball went ("the man at mid-off").
+weak_direction_words: [at, by]
+direction_window: 3     # words between the direction word and the position
+
+# Depth: these just before a position push it to the outfield or keep it in the ring.
+outfield_words: [deep, long, sweeper, boundary, rope, fence]
+inner_words: [short, silly]
+depth_window: 2
+# Anywhere in the text these mean the ball reached the outfield.
+outfield_anywhere: ["into the stands", "over the rope", "to the fence", "to the boundary", "to the rope", "all the way", "maximum", "outfield"]

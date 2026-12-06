@@ -1,0 +1,52 @@
+# Venue for the prototype match (A0, ADR 0012). Facts carry their source.
+name: Narendra Modi Stadium
+city: Ahmedabad
+country: India
+latitude: 23.09139
+longitude: 72.59722
+capacity: 132000
+opened: "2020 (rebuilt on the site of Sardar Patel Stadium, Motera)"
+ends: [Adani Pavilion End, Jio End]
+surface: Bermuda grass
+centre_pitches: 11
+facts_source:
+  label: Wikipedia, "Narendra Modi Stadium"
+  url: https://en.wikipedia.org/wiki/Narendra_Modi_Stadium
+  licence: CC BY-SA 4.0
+
+photo:
+  path: /venues/narendra-modi-stadium.jpg
+  caption: View from the gallery
+  credit: A Cricket Premi (copyright Sunny R) via Wikimedia Commons
+  licence: CC BY-SA 4.0
+  url: https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg
+
+# This account was published before the toss. It is available at replay position zero.
+pitch_report:
+  number: 6
+  soil: Mixed red and black soil
+  appearance: Flat and even
+  expected_pace: Slightly slower than other surfaces used at the venue that season
+  expected_spin: Little assistance expected
+  reported_at: "2026-05-31T18:52:00+05:30"
+  reporters: Ian Bishop and Aaron Finch
+  source:
+    label: NDTV Profit live report
+    url: https://www.ndtvprofit.com/sports/cricket-indian-premier-league-ipl-2026-final-rcb-vs-gt-live-score-updates-royal-challengers-bengaluru-vs-gujarat-titans-match-scorecard-result-virat-k-11571558
+  quote: I think that this might be slightly on the slower side.
+  quote_source:
+    label: Cricbuzz broadcast transcript
+    url: https://m.cricbuzz.com/live-cricket-full-commentary/155409/rcb-vs-gt-final-indian-premier-league-2026
+  batting_first: A flat surface offered an opportunity to score early. The prospect of a slightly slower pitch made judging the pace and rotating strike important.
+  chasing: The report expected batting to get easier later. While bowling first, the seamers could use hard lengths to keep the chase manageable.
+
+# Venue history: Cricsheet IPL files for this ground, before this match only.
+history:
+  folder: narendra-modi-stadium          # under backend/data/history/
+  names:                                 # the ground's names in Cricsheet
+    - Narendra Modi Stadium, Ahmedabad
+    - Sardar Patel Stadium, Motera, Ahmedabad
+  source:
+    label: Cricsheet (IPL ball-by-ball)
+    url: https://cricsheet.org/downloads/
+    licence: ODC-By 1.0

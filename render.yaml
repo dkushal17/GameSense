@@ -1,0 +1,17 @@
+# Render blueprint for the GameSense API (ADR 0014). The frontend is on Vercel.
+# The app keeps the match in memory, so run exactly one instance.
+services:
+  - type: web
+    name: gamesense-api
+    runtime: python
+    plan: free
+    # Editable install: the app reads config/, ml/data and backend/data from the repo.
+    buildCommand: pip install -e ./backend
+    startCommand: uvicorn --factory cricinsights.entrypoints.api.main:create_app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/matches
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.14"
+      # Set after the frontend is live, as a JSON list, e.g. ["https://gamesense.vercel.app"]
+      - key: CRICINSIGHTS_CORS_ORIGINS
+        sync: false

@@ -1,0 +1,54 @@
+# Pressure Index (B8) — see docs/prd-trd.md §2.8 and ADR 0006 (competition profiles).
+# Top-level values are the default profile (identical to pressure_v1, the PRD spec).
+# PI = 100 × (D·wD + B·wB + R·wR + W·wW), recomputed after every legal delivery.
+version: pressure_v2
+
+weights:            # must sum to 1.0
+  D: 0.25           # dot-ball streak
+  B: 0.25           # boundary drought
+  R: 0.35           # rate gap (chase: RRR − CRR; batting first: par − CRR)
+  W: 0.15           # recent wickets
+
+caps:
+  dots: 6           # D = min(consecutive dots / dots, 1)
+  drought: 18       # B = min(legal balls since last boundary / drought, 1)
+  rrr_gap: 6        # chase: R = clamp((RRR − CRR) / rrr_gap, 0, 1)
+  par_gap: 4        # batting first: R = clamp((par − CRR) / par_gap, 0, 1)
+  wickets_window: 30  # legal balls looked back for W
+  wickets_cap: 3    # W = min(wickets in window / wickets_cap, 1)
+
+bands:              # inclusive integer ranges, contiguous over 0–100
+  - { name: Low, min: 0, max: 30 }
+  - { name: Building, min: 31, max: 55 }
+  - { name: High, min: 56, max: 75 }
+  - { name: Extreme, min: 76, max: 100 }
+
+par_run_rates:      # batting-first par run rate per format (venue averages come later)
+  T20: 8.0
+
+# Band-change reason: "Pressure {band}: {driver 1}, {driver 2}." from the top 2 weighted components.
+reasons:
+  headline: "Pressure {band}: {drivers}."
+  separator: ", "
+  max_drivers: 2
+  calm: "runs flowing freely"
+  dots: "{count} dot balls in a row"
+  dot: "a dot ball"
+  drought: "{count} balls without a boundary"
+  chase_gap: "RRR {gap} above CRR"
+  par_gap: "run rate {gap} below par"
+  out_of_balls: "no balls left"
+  wickets: "{count} wickets in the last {window} balls"
+  wicket: "a wicket in the last {window} balls"
+
+# Competition profiles: override only the par rate and the dot/drought caps.
+# Applied when the match's series name starts with series_prefix. Weights and bands never change.
+profiles:
+  - name: IPL
+    series_prefix: "Indian Premier League"
+    # From the 20 IPL 2026 fixture matches (backend/tests/fixtures/cricsheet):
+    par_run_rates:
+      T20: 10.3       # mean first-innings run rate (206 off 20 overs)
+    caps:
+      dots: 3         # 3+ dots in a row: top ~3% of IPL legal balls
+      drought: 12     # 95th percentile of balls since the last boundary
